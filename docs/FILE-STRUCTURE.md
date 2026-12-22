@@ -3,7 +3,6 @@
 ```
 Lensing Mirror/
 ├── README.md                     What it is, pictures, links
-├── Lensing Mirror.md             The project brief (deliverables, assumptions, changelog)
 ├── project.yml                   XcodeGen spec → LensingMirror.xcodeproj
 ├── LensingMirror.xcodeproj/      Generated Xcode project
 ├── Sources/
