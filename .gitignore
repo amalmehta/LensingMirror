@@ -3,3 +3,8 @@ build/
 DerivedData/
 *.xcodeproj/xcuserdata/
 .claude/
+
+# Build notes, kept local
+/CLAUDE.md
+/Lensing Mirror.md
+/Shortcuts.md
